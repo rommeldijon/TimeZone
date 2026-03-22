@@ -1,12 +1,12 @@
-// App.js
 import React from 'react';
-import { SafeAreaView, StyleSheet } from 'react-native';
+import { SafeAreaView, StyleSheet, StatusBar } from 'react-native';
 import TimeZoneStatus from './TimeZoneStatus';
 
 export default function App() {
   return (
     <SafeAreaView style={styles.container}>
-     <TimeZoneStatus/>
+      <StatusBar barStyle="light-content" />
+      <TimeZoneStatus />
     </SafeAreaView>
   );
 }
@@ -14,5 +14,6 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+    backgroundColor: '#020617',
   },
 });
